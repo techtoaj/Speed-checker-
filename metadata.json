@@ -1,0 +1,6 @@
+{
+  "name": "PulseNet",
+  "description": "Internet speed checker, live data monitor, and Wi-Fi signal strength & channel analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

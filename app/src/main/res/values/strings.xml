@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">PulseNet</string>
+    <string name="nav_speed">Speed</string>
+    <string name="nav_wifi">Wi-Fi</string>
+    <string name="nav_data">Data</string>
+    <string name="nav_history">History</string>
+
+    <!-- Speed Screen -->
+    <string name="action_start_test">START TEST</string>
+    <string name="action_stop_test">STOP</string>
+    <string name="action_run_again">TEST AGAIN</string>
+    <string name="phase_idle">Ready</string>
+    <string name="phase_ping">Measuring latency…</string>
+    <string name="phase_download">Testing download…</string>
+    <string name="phase_upload">Testing upload…</string>
+    <string name="phase_complete">Test complete</string>
+    <string name="phase_cancelled">Test stopped</string>
+    <string name="phase_error">Test failed</string>
+    <string name="label_download">DOWNLOAD</string>
+    <string name="label_upload">UPLOAD</string>
+    <string name="label_ping">PING</string>
+    <string name="label_jitter">JITTER</string>
+    <string name="label_loss">LOSS</string>
+    <string name="label_last_result">Last Result</string>
+    <string name="label_quality_rating">Connection Rating</string>
+    <string name="label_server">Test Server</string>
+    <string name="label_live_throughput">Live Throughput</string>
+    <string name="cd_speed_gauge">Speedometer gauge displaying live internet speed</string>
+    <string name="cd_settings_button">Open settings</string>
+
+    <!-- Wi-Fi Screen -->
+    <string name="wifi_title">Wi-Fi Analyzer</string>
+    <string name="wifi_scan_action">Scan</string>
+    <string name="wifi_scanning">Scanning…</string>
+    <string name="wifi_signal_stability">Signal Stability (60s)</string>
+    <string name="wifi_channel_spectrum">Channel Congestion</string>
+    <string name="wifi_nearby_networks">Nearby Networks</string>
+    <string name="wifi_connection_details">Link Diagnostics</string>
+    <string name="wifi_permission_title">Unlock Full Wi-Fi Analysis</string>
+    <string name="wifi_permission_body">Grant location access so Android lets PulseNet read your connected SSID, BSSID, and nearby Wi-Fi channel interference.</string>
+    <string name="wifi_permission_grant">Grant Access</string>
+    <string name="wifi_disabled_title">Wi-Fi is turned off</string>
+    <string name="wifi_disabled_body">Enable Wi-Fi to measure live signal strength (dBm), channel width, and nearby network congestion.</string>
+    <string name="wifi_empty_scan">No nearby networks reported yet. Tap Scan or ensure Location is enabled on your device.</string>
+    <string name="wifi_open_settings">Open Wi-Fi Settings</string>
+    <string name="wifi_best_channel">Best Channel</string>
+
+    <!-- Data Screen -->
+    <string name="data_title">Data Monitor</string>
+    <string name="data_live_rate">Live Interface Rate</string>
+    <string name="data_session_usage">Session Usage</string>
+    <string name="data_reset_session">Reset</string>
+    <string name="data_device_totals">Total Since Boot</string>
+    <string name="data_wifi_label">Wi-Fi &amp; Other</string>
+    <string name="data_mobile_label">Mobile Data</string>
+    <string name="data_network_info">Active Interface</string>
+    <string name="data_allowance_title">Monthly Allowance Tracker</string>
+    <string name="data_edit_cap">Set Cap</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Test History</string>
+    <string name="history_empty_title">No tests recorded yet</string>
+    <string name="history_empty_body">Run your first speed test to track download, upload, ping, and signal trends over time.</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_clear_confirm_title">Clear all history?</string>
+    <string name="history_clear_confirm_body">This permanently removes all saved speed tests from this device.</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_trend_title">Speed Trend</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_speed_unit">Speed Unit</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_data_cap">Mobile Allowance Alert (GB)</string>
+    <string name="settings_done">Done</string>
+</resources>
